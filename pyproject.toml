@@ -1,0 +1,21 @@
+[project]
+name = "mcp-weather-server-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.118.2",
+    "fastmcp>=2.12.4",
+    "httpx>=0.28.1",
+    "mcp>=1.16.0",
+    "python-dotenv>=1.1.1",
+    "uvicorn>=0.37.0",
+]
+
+[project.scripts]
+mcp-weather-server-project = "mcp_weather_server_project:main"
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.10.0"]
+build-backend = "uv_build"
